@@ -7,6 +7,12 @@ Agents decide as they go, and the reasons vanish with the session. whatwhy
 makes the reasons a precondition of the commit, and gives agents one command
 for every step so they never number, index or restatus a document by hand.
 
+
+
+https://github.com/user-attachments/assets/ca604e5c-8b86-4ea1-bdc7-731d0bb4dc52
+
+
+
 ## Use it
 
 In any git repository, new or existing:
