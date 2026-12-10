@@ -12,7 +12,7 @@ import { basename, dirname, isAbsolute, join, posix } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { parseArgs } from 'node:util'
 
-export const VERSION = '0.2.1'
+export const VERSION = '0.3.0'
 
 const USAGE = `whatwhy ${VERSION}: PRDs say what, ADRs say why.
 
