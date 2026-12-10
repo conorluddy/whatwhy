@@ -21,7 +21,7 @@ write a new ADR with `supersedes: ADR-NNNN`.
 
 ## Decision
 
-<What we will do, in the active voice.>
+<What we will do, in the active voice, naming who or what does it.>
 
 ## Consequences
 
