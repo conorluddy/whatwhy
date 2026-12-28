@@ -13,4 +13,4 @@
 | [ADR-0008](0008-the-cli-stays-one-file-with-scaffolding-in-templates.md) | The CLI stays one file, with scaffolding in a templates directory | accepted | 2026-11-21 |
 | [ADR-0009](0009-document-locations-are-configuration-and-existing-adrs-are-converted-in-place.md) | Document locations are configuration, and existing ADRs are converted in place | accepted | 2026-11-21 |
 | [ADR-0010](0010-the-commit-hook-reports-errors-only.md) | The commit hook reports errors only | accepted | 2026-11-21 |
-| [ADR-0011](0011-merging-a-new-version-to-main-publishes-it-to-npm.md) | Merging a new version to main publishes it to npm | proposed | 2026-12-28 |
+| [ADR-0011](0011-merging-a-new-version-to-main-publishes-it-to-npm.md) | Merging a new version to main publishes it to npm | accepted | 2026-12-28 |

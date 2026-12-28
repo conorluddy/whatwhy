@@ -1,7 +1,7 @@
 ---
 id: ADR-0011
 title: Merging a new version to main publishes it to npm
-status: proposed
+status: accepted
 date: "2026-12-28"
 prd: PRD-0002
 ---
